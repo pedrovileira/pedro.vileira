@@ -901,3 +901,21 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 @media (min-width: 768px) and (max-width: 1023px) { .fw-meta { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 767px) { .fw-strip__item { width: 78vw; } .fw-project { padding-top: var(--sp-4); } }
+
+.nav.nav--compact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav.nav--compact .nav__compact-name {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: max-content;
+  max-width: calc(100% - 24px);
+  white-space: nowrap;
+  text-align: center;
+  font-size: clamp(10px, 0.8vw, 12px);
+}
