@@ -15,7 +15,7 @@ export const filmWork = {
   // ✏️ Texto de apresentação no topo da seção
   overviewLabel: 'OVERVIEW',
   overview:
-    'Sou filmmaker e crio captações e produções audiovisuais para empresas e marcas. [Escreva aqui uma breve descrição do seu trabalho: estilo de imagem, tipos de projeto, como você conduz a produção.]',
+    'Sou filmmaker e crio captações e produções audiovisuais para empresas e marcas.',
 
   // ✏️ Rótulos dos campos (mude se quiser outro idioma)
   labels: { role: 'Role', tools: 'Tools', credits: 'Client Credits' },
@@ -26,10 +26,10 @@ export const filmWork = {
 
   // ✏️ A ordem aqui é a ordem na página. Projetos 01, 03, 05: texto à esquerda · 02, 04: vídeo à esquerda.
   projects: [
-    { brand: 'Nome da Marca 01', description: 'Breve descrição do projeto 01: o que foi produzido, para quem e com qual objetivo.', role: 'Direção, captação e edição', tools: 'Black Magic Camera, DaVinci Resolve, CapCut', credits: 'Cliente: Nome do cliente / Produção: Pedro Vileira', video: '/videos/film-work/01.mp4', poster: '/videos/film-work/01.jpg' },
-    { brand: 'Nome da Marca 02', description: 'Breve descrição do projeto 02: o que foi produzido, para quem e com qual objetivo.', role: 'Captação e edição', tools: 'Black Magic Camera, DaVinci Resolve', credits: 'Cliente: Nome do cliente / Produção: Pedro Vileira', video: '/videos/film-work/02.mp4', poster: '/videos/film-work/02.jpg' },
-    { brand: 'Nome da Marca 03', description: 'Breve descrição do projeto 03: o que foi produzido, para quem e com qual objetivo.', role: 'Direção e edição', tools: 'Black Magic Camera, CapCut', credits: 'Cliente: Nome do cliente / Produção: Pedro Vileira', video: '/videos/film-work/03.mp4', poster: '/videos/film-work/03.jpg' },
-    { brand: 'Nome da Marca 04', description: 'Breve descrição do projeto 04: o que foi produzido, para quem e com qual objetivo.', role: 'Captação, edição e color', tools: 'Black Magic Camera, DaVinci Resolve', credits: 'Cliente: Nome do cliente / Produção: Pedro Vileira', video: '/videos/film-work/04.mp4', poster: '/videos/film-work/04.jpg' },
-    { brand: 'Nome da Marca 05', description: 'Breve descrição do projeto 05: o que foi produzido, para quem e com qual objetivo.', role: 'Direção, captação e edição', tools: 'Black Magic Camera, DaVinci Resolve, After Effects', credits: 'Cliente: Nome do cliente / Produção: Pedro Vileira', video: '/videos/film-work/05.mp4', poster: '/videos/film-work/05.jpg' },
+    { brand: 'Alvorada Church', description: 'Cobertura completa da celebração dos 6 anos da igreja.', role: 'Direção, captação e edição', tools: 'Black Magic Camera, DaVinci Resolve, CapCut', credits: 'Produção: Pedro Vileira', video: '/videos/film-work/01.mp4', poster: '/videos/film-work/01.jpg' },
+    { brand: 'Colinas Imóveis', description: 'Captação de imoveis de alto padrão', role: 'Captação e edição.', tools: 'Black Magic Camera, DaVinci Resolve', credits: 'Cliente: Colinas Imóveis / Produção: Pedro Vileira', video: '/videos/film-work/02.mp4', poster: '/videos/film-work/02.jpg' },
+    { brand: 'Camargo Contabil', description: 'Registro de toda a palestra sobre Reforma Tributaria.', role: 'Direção e edição', tools: 'Black Magic Camera, CapCut', credits: 'Cliente: Leandro Camargo / Produção: Pedro Vileira', video: '/videos/film-work/03.mp4', poster: '/videos/film-work/03.jpg' },
+    { brand: 'Felipe Raso', description: 'Gravação de edição da ministração do Pastor e também Designer, Felipe Raso em conferência.', role: 'Captação, edição e color', tools: 'Black Magic Camera, DaVinci Resolve', credits: 'Cliente: Felipe Raso / Produção: Pedro Vileira', video: '/videos/film-work/04.mp4', poster: '/videos/film-work/04.jpg' },
+    { brand: 'Alice Conrado', description: 'Captação e produção de conteúdo.', role: 'Direção, captação e edição', tools: 'Black Magic Camera, DaVinci Resolve, After Effects', credits: 'Cliente: Alice Conrado Hair / Produção: Pedro Vileira', video: '/videos/film-work/05.mp4', poster: '/videos/film-work/05.jpg' },
   ] as FilmProject[],
 };
